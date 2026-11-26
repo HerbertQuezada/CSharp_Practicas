@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\hquezadaa\\source\\repos\\CSharp_Practicas\\",
+<<<<<<< HEAD
   "Documents": [],
+=======
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{946023C2-03C9-4C79-9C11-D67F68C66FEF}|VonageNet\\VonageNet.csproj|c:\\users\\hquezadaa\\source\\repos\\csharp_practicas\\vonagenet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{946023C2-03C9-4C79-9C11-D67F68C66FEF}|VonageNet\\VonageNet.csproj|solutionrelative:vonagenet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{206BB688-5BEE-48A3-928E-D4D90D5561A4}|TwilioNet\\TwilioNet.csproj|c:\\users\\hquezadaa\\source\\repos\\csharp_practicas\\twilionet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{206BB688-5BEE-48A3-928E-D4D90D5561A4}|TwilioNet\\TwilioNet.csproj|solutionrelative:twilionet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+>>>>>>> 30d3679 (Se quito la llave secreta)
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -14,6 +27,35 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+<<<<<<< HEAD
+=======
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hquezadaa\\source\\repos\\CSharp_Practicas\\VonageNet\\Program.cs",
+              "RelativeDocumentMoniker": "VonageNet\\Program.cs",
+              "ToolTip": "C:\\Users\\hquezadaa\\source\\repos\\CSharp_Practicas\\VonageNet\\Program.cs",
+              "RelativeToolTip": "VonageNet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:10:48.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hquezadaa\\source\\repos\\CSharp_Practicas\\TwilioNet\\Program.cs",
+              "RelativeDocumentMoniker": "TwilioNet\\Program.cs",
+              "ToolTip": "C:\\Users\\hquezadaa\\source\\repos\\CSharp_Practicas\\TwilioNet\\Program.cs",
+              "RelativeToolTip": "TwilioNet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-01T15:08:03.305Z",
+              "EditorCaption": ""
+>>>>>>> 30d3679 (Se quito la llave secreta)
             }
           ]
         }
